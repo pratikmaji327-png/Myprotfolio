@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3797 >>
+stream
+q 0.055 0.067 0.120 rg 0 605 612 187 re f Q
+q 0.400 0.520 0.920 rg 42 600 54 2 re f Q
+BT 0.970 0.970 0.990 rg /F2 30 Tf 1 0 0 1 42 742 Tm (Pratik Maji) Tj ET
+BT 0.720 0.770 0.970 rg /F2 10 Tf 1 0 0 1 42 716 Tm (ENGINEERING STUDENT  /  ASPIRING SOFTWARE DEVELOPER) Tj ET
+BT 0.870 0.880 0.930 rg /F1 10 Tf 1 0 0 1 42 696 Tm (Information Technology  |  IIEST Shibpur) Tj ET
+BT 0.640 0.680 0.780 rg /F1 8 Tf 1 0 0 1 42 665 Tm (STARTER RESUME - replace contact details and expected graduation year before sharing.) Tj ET
+BT 0.320 0.380 0.720 rg /F2 9 Tf 1 0 0 1 42 574 Tm (PROFILE) Tj ET
+q 0.850 0.870 0.910 RG 0.55 w 42 567 m 570 567 l S Q
+BT 0.170 0.190 0.250 rg /F1 9 Tf 1 0 0 1 42 551 Tm (Information Technology engineering student at IIEST Shibpur, aspiring to build a career in software development.) Tj ET
+BT 0.170 0.190 0.250 rg /F1 9 Tf 1 0 0 1 42 536 Tm (Interested in programming, frontend development, problem-solving, and learning through hands-on projects.) Tj ET
+BT 0.320 0.380 0.720 rg /F2 9 Tf 1 0 0 1 42 504 Tm (EDUCATION) Tj ET
+q 0.850 0.870 0.910 RG 0.55 w 42 497 m 570 497 l S Q
+BT 0.170 0.190 0.250 rg /F2 10 Tf 1 0 0 1 42 481 Tm (Bachelor of Technology \(B.Tech\) - Information Technology) Tj ET
+BT 0.170 0.190 0.250 rg /F1 9 Tf 1 0 0 1 42 465 Tm (Indian Institute of Engineering Science and Technology \(IIEST\), Shibpur) Tj ET
+BT 0.380 0.400 0.470 rg /F1 8 Tf 1 0 0 1 42 449 Tm (Current status: Engineering student  |  Expected graduation: update this detail) Tj ET
+BT 0.320 0.380 0.720 rg /F2 9 Tf 1 0 0 1 42 416 Tm (SELECTED PROJECTS) Tj ET
+q 0.850 0.870 0.910 RG 0.55 w 42 409 m 570 409 l S Q
+BT 0.170 0.190 0.250 rg /F2 10 Tf 1 0 0 1 42 393 Tm (Attendly - College Attendance Management Dashboard) Tj ET
+BT 0.170 0.190 0.250 rg /F1 8 Tf 1 0 0 1 42 377 Tm (HTML, CSS, JavaScript  |  Attendance tracking, subject management, statistics, timetable, local storage.) Tj ET
+BT 0.380 0.400 0.470 rg /F1 8 Tf 1 0 0 1 42 361 Tm (A web-based dashboard concept for organizing attendance and semester information.) Tj ET
+BT 0.170 0.190 0.250 rg /F2 10 Tf 1 0 0 1 42 333 Tm (EventEase - Event Management Website) Tj ET
+BT 0.170 0.190 0.250 rg /F1 8 Tf 1 0 0 1 42 317 Tm (HTML, CSS, JavaScript  |  Static frontend website developed around academic Java OOP requirements.) Tj ET
+BT 0.380 0.400 0.470 rg /F1 8 Tf 1 0 0 1 42 301 Tm (Focus: frontend development and an event discovery experience.) Tj ET
+BT 0.320 0.380 0.720 rg /F2 9 Tf 1 0 0 1 42 267 Tm (TECHNICAL TOOLKIT) Tj ET
+q 0.850 0.870 0.910 RG 0.55 w 42 260 m 570 260 l S Q
+BT 0.170 0.190 0.250 rg /F2 9 Tf 1 0 0 1 42 244 Tm (Languages) Tj ET
+BT 0.170 0.190 0.250 rg /F1 9 Tf 1 0 0 1 142 244 Tm (C, C++, Java, Python) Tj ET
+BT 0.170 0.190 0.250 rg /F2 9 Tf 1 0 0 1 42 225 Tm (Web) Tj ET
+BT 0.170 0.190 0.250 rg /F1 9 Tf 1 0 0 1 142 225 Tm (HTML, CSS, JavaScript) Tj ET
+BT 0.170 0.190 0.250 rg /F2 9 Tf 1 0 0 1 42 206 Tm (Tools) Tj ET
+BT 0.170 0.190 0.250 rg /F1 9 Tf 1 0 0 1 142 206 Tm (Git, GitHub, VS Code) Tj ET
+BT 0.170 0.190 0.250 rg /F2 9 Tf 1 0 0 1 42 187 Tm (Concepts) Tj ET
+BT 0.170 0.190 0.250 rg /F1 8 Tf 1 0 0 1 142 187 Tm (Object-oriented programming, data structures, algorithms, problem-solving) Tj ET
+BT 0.320 0.380 0.720 rg /F2 9 Tf 1 0 0 1 42 153 Tm (INTERESTS) Tj ET
+q 0.850 0.870 0.910 RG 0.55 w 42 146 m 570 146 l S Q
+BT 0.170 0.190 0.250 rg /F1 8 Tf 1 0 0 1 42 130 Tm (Software development, web development, data structures and algorithms, exploring new technologies,) Tj ET
+BT 0.170 0.190 0.250 rg /F1 8 Tf 1 0 0 1 42 115 Tm (and problem-solving.) Tj ET
+q 0.850 0.870 0.910 RG 0.55 w 42 87 m 570 87 l S Q
+BT 0.320 0.380 0.720 rg /F2 8 Tf 1 0 0 1 42 68 Tm (CONTACT DETAILS) Tj ET
+BT 0.380 0.400 0.470 rg /F1 8 Tf 1 0 0 1 132 68 Tm (Add your email, GitHub, and LinkedIn links before sharing this resume.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4244
+%%EOF

@@ -8,7 +8,7 @@ A responsive personal portfolio built with semantic HTML, modern CSS, and vanill
 - `css/style.css` — visual theme, responsive layouts, illustration, hover states, and motion/reduced-motion styles.
 - `js/script.js` — mobile navigation, role typing effect, scroll progress, active navigation, reveal animations, project tilt, and the email handoff.
 - `assets/images/` — place an optional real profile image or other optimized images here.
-- `assets/Pratik_Maji_Resume.pdf` — add your own resume PDF here when ready; it is not included because no resume was provided.
+- `assets/Pratik_Maji_Resume.pdf` — downloadable starter resume based only on the supplied details; update its marked contact and graduation-year placeholders before sharing.
 
 ## Run locally
 
@@ -18,7 +18,7 @@ Open `index.html` in a browser, or serve this folder with any static file server
 
 1. Replace the placeholder GitHub, LinkedIn, email, repository, and live-demo URLs in `index.html`.
 2. Update the editable education timeline details with your expected passing year and any additional information.
-3. Add your own resume PDF at `assets/Pratik_Maji_Resume.pdf` before publishing; the hero download button points to this file.
+3. Replace the starter resume PDF with your finalized details before publishing; the hero download button points to this file.
 4. If you want a traditional image in place of the CSS portrait illustration, add an optimized image under `assets/images/` and update the hero markup and styles.
 5. The contact form opens a prefilled email draft; it does not submit or store data. To accept messages directly, connect an endpoint or a service such as Formspree and update the form handling in `js/script.js`.
 
